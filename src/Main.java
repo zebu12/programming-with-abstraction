@@ -14,7 +14,10 @@ public class Main {
         float width = sc.nextFloat();
 
 
-        Rectangle r = new Rectangle(height, width);
+        Shape r;
+
+
+         r = new Rectangle(height, width);
 
         r.draw();
         System.out.println("The area of the rectangle is " + r.calculateArea());
@@ -26,12 +29,12 @@ public class Main {
         float radius = sc.nextFloat();
 
 
-        Circle c = new Circle(radius);
+        r = new Circle(radius);
 
 
-        c.draw();
-        System.out.println("The area of the circle is " + c.calculateArea());
+        r.draw();
+        System.out.println("The area of the circle is " + r.calculateArea());
 
-        System.out.println("Calculating Perimeter of Circle: "+c.calculatePerimeter());
+        System.out.println("Calculating Perimeter of Circle: "+r.calculatePerimeter());
     }
 }
