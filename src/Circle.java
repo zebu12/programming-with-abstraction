@@ -1,6 +1,6 @@
 public class Circle extends Shape {
 
-    private float radius;
+    private final float radius;
 
 
     public Circle(float radius) {

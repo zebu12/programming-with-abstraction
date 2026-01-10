@@ -1,9 +1,8 @@
-public class Rectangle extends Shape{
+public class Rectangle extends Shape {
 
 
-
-    private float height;
-    private float width;
+    private final float height;
+    private final float width;
 
     public Rectangle(float height, float width) {
         this.height = height;

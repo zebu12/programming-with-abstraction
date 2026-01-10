@@ -17,7 +17,7 @@ public class Main {
         Shape r;
 
 
-         r = new Rectangle(height, width);
+        r = new Rectangle(height, width);
 
         r.draw();
         System.out.println("The area of the rectangle is " + r.calculateArea());
@@ -35,6 +35,6 @@ public class Main {
         r.draw();
         System.out.println("The area of the circle is " + r.calculateArea());
 
-        System.out.println("Calculating Perimeter of Circle: "+r.calculatePerimeter());
+        System.out.println("Calculating Perimeter of Circle: " + r.calculatePerimeter());
     }
 }
